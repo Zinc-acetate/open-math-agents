@@ -1,0 +1,100 @@
+{
+  "verifierSHA256": "47c64a821e9be965c9e01828bdebb71e9cad911127e364665915fd6978c2d4b2",
+  "bands": [
+    {
+      "band": 0,
+      "total": 775937,
+      "verified": 775937,
+      "work": 314270348431,
+      "verifiedWork": 314270348431,
+      "milliseconds": 417435,
+      "inputSHA256": "7948003bcf812bdc7cb9adceea04a77812fc08864c83a3d592268409039df8b1",
+      "minimum": [
+        16098480,
+        2042040
+      ],
+      "missingParts": [],
+      "failedOrders": []
+    },
+    {
+      "band": 1,
+      "total": 977206,
+      "verified": 977206,
+      "work": 791471979276,
+      "verifiedWork": 791471979276,
+      "milliseconds": 993309,
+      "inputSHA256": "a2c1cf1a34304ad271424c47767645a454bd9558d193d2ff9a37b79b25392087",
+      "minimum": [
+        33412960,
+        4084080
+      ],
+      "missingParts": [],
+      "failedOrders": []
+    },
+    {
+      "band": 2,
+      "total": 1057787,
+      "verified": 1057787,
+      "work": 1714940291254,
+      "verifiedWork": 1714940291254,
+      "milliseconds": 2217456,
+      "inputSHA256": "180eb31476244bdc828c2e25f99a8ccd2527891c422d5754abee7704c46b3bd6",
+      "minimum": [
+        67863920,
+        8168160
+      ],
+      "missingParts": [],
+      "failedOrders": []
+    },
+    {
+      "band": 3,
+      "total": 641713,
+      "verified": 641713,
+      "work": 2079311917274,
+      "verifiedWork": 2079311917274,
+      "milliseconds": 2770421,
+      "inputSHA256": "9307a5bad98482bc1badc87ebe21c48b6b773f95783f50e43d2be1b675e6e2e5",
+      "minimum": [
+        134957280,
+        16546530
+      ],
+      "missingParts": [],
+      "failedOrders": []
+    },
+    {
+      "band": 4,
+      "total": 72272,
+      "verified": 72272,
+      "work": 468130640168,
+      "verifiedWork": 468130640168,
+      "milliseconds": 751048,
+      "inputSHA256": "8c122a86ccd3518b99f6a231f3012f8b27ab005b3b35644f66c538c5c0d527f4",
+      "minimum": [
+        268638560,
+        32083590
+      ],
+      "missingParts": [],
+      "failedOrders": []
+    },
+    {
+      "band": 5,
+      "total": 150,
+      "verified": 150,
+      "work": 1954728476,
+      "verifiedWork": 1954728476,
+      "milliseconds": 6603,
+      "inputSHA256": "719ee5f38482641f796ac3d1046305e0374cf11852b1dac17a6f34edd78ab99b",
+      "minimum": [
+        529629600,
+        64234170
+      ],
+      "missingParts": [],
+      "failedOrders": []
+    }
+  ],
+  "total": 3525065,
+  "verified": 3525065,
+  "totalWork": 5370079904879,
+  "verifiedWork": 5370079904879,
+  "failed": 0
+}

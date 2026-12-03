@@ -1,0 +1,639 @@
+{
+  "startedUTC": "2026-12-03T04:20:43+00:00",
+  "verifierSHA256": "47c64a821e9be965c9e01828bdebb71e9cad911127e364665915fd6978c2d4b2",
+  "selectorSHA256": "3ba37a22ab162804d989cbd70c530fa4aeae6ba1d84070fdcaaf64b17268ff69",
+  "runnerSHA256": "da9c707c124d21fd1e0ef48e06598ff9a4abe1e9c90302e21841759bffce8a87",
+  "integerShortcuts": {
+    "quotientCases": 6600,
+    "correctedHighEstimates": 1494,
+    "divisibilityCases": 2871
+  },
+  "listingCompletedUTC": "2026-12-03T04:20:43+00:00",
+  "bands": [
+    {
+      "band": 0,
+      "inputSHA256": "7948003bcf812bdc7cb9adceea04a77812fc08864c83a3d592268409039df8b1",
+      "inputOrders": 775937,
+      "verifiedParts": 95,
+      "expectedParts": 95,
+      "checkedOrders": 775937,
+      "missingParts": 0,
+      "firstMissingIndex": null,
+      "minSurplusThousandths": 16098480,
+      "argMin": 2042040,
+      "failures": [],
+      "checkedInputStreamSHA256": "7948003bcf812bdc7cb9adceea04a77812fc08864c83a3d592268409039df8b1",
+      "checkedHalfCountsStreamSHA256": "d5906adabb341479f471667219db9042c2ea8a1840b47e3a43fde5b21787db90"
+    },
+    {
+      "band": 1,
+      "inputSHA256": "a2c1cf1a34304ad271424c47767645a454bd9558d193d2ff9a37b79b25392087",
+      "inputOrders": 977206,
+      "verifiedParts": 120,
+      "expectedParts": 120,
+      "checkedOrders": 977206,
+      "missingParts": 0,
+      "firstMissingIndex": null,
+      "minSurplusThousandths": 33412960,
+      "argMin": 4084080,
+      "failures": [],
+      "checkedInputStreamSHA256": "a2c1cf1a34304ad271424c47767645a454bd9558d193d2ff9a37b79b25392087",
+      "checkedHalfCountsStreamSHA256": "16388aef6548a8780f0a9f3a72039414572a66ee99f893d8926854ad2406e7f5"
+    },
+    {
+      "band": 2,
+      "inputSHA256": "180eb31476244bdc828c2e25f99a8ccd2527891c422d5754abee7704c46b3bd6",
+      "inputOrders": 1057787,
+      "verifiedParts": 130,
+      "expectedParts": 130,
+      "checkedOrders": 1057787,
+      "missingParts": 0,
+      "firstMissingIndex": null,
+      "minSurplusThousandths": 67863920,
+      "argMin": 8168160,
+      "failures": [],
+      "checkedInputStreamSHA256": "180eb31476244bdc828c2e25f99a8ccd2527891c422d5754abee7704c46b3bd6",
+      "checkedHalfCountsStreamSHA256": "9cbe0b928bef1bace042c5147139365ba9a43ea6929bbd5f5185c2383595db88"
+    },
+    {
+      "band": 3,
+      "inputSHA256": "9307a5bad98482bc1badc87ebe21c48b6b773f95783f50e43d2be1b675e6e2e5",
+      "inputOrders": 641713,
+      "verifiedParts": 157,
+      "expectedParts": 157,
+      "checkedOrders": 641713,
+      "missingParts": 0,
+      "firstMissingIndex": null,
+      "minSurplusThousandths": 134957280,
+      "argMin": 16546530,
+      "failures": [],
+      "checkedInputStreamSHA256": "9307a5bad98482bc1badc87ebe21c48b6b773f95783f50e43d2be1b675e6e2e5",
+      "checkedHalfCountsStreamSHA256": "53f46133862b0ac032f9f27c53a759178ba58dca500d56642746ce9e2046c574"
+    },
+    {
+      "band": 4,
+      "inputSHA256": "8c122a86ccd3518b99f6a231f3012f8b27ab005b3b35644f66c538c5c0d527f4",
+      "inputOrders": 72272,
+      "verifiedParts": 36,
+      "expectedParts": 36,
+      "checkedOrders": 72272,
+      "missingParts": 0,
+      "firstMissingIndex": null,
+      "minSurplusThousandths": 268638560,
+      "argMin": 32083590,
+      "failures": [],
+      "checkedInputStreamSHA256": "8c122a86ccd3518b99f6a231f3012f8b27ab005b3b35644f66c538c5c0d527f4",
+      "checkedHalfCountsStreamSHA256": "d9e5980cc446f2d7bea53011d98c7805c422fa0c78e4662531be23958eb6e310"
+    },
+    {
+      "band": 5,
+      "inputSHA256": "719ee5f38482641f796ac3d1046305e0374cf11852b1dac17a6f34edd78ab99b",
+      "inputOrders": 150,
+      "verifiedParts": 1,
+      "expectedParts": 1,
+      "checkedOrders": 150,
+      "missingParts": 0,
+      "firstMissingIndex": null,
+      "minSurplusThousandths": 529629600,
+      "argMin": 64234170,
+      "failures": [],
+      "checkedInputStreamSHA256": "719ee5f38482641f796ac3d1046305e0374cf11852b1dac17a6f34edd78ab99b",
+      "checkedHalfCountsStreamSHA256": "8a59e075d1eb2712e52a291a216e9601edec89624344c9caefa614a4946fa8a3"
+    }
+  ],
+  "checkedOrders": 3525065,
+  "expectedOrders": 3525065,
+  "complete": true,
+  "failures": [],
+  "euclidChecks": [
+    {
+      "n": 2000004,
+      "phi": 666664,
+      "previousTotientSum": 1215859022612,
+      "halfCount": 146383
+    },
+    {
+      "n": 2042040,
+      "phi": 368640,
+      "previousTotientSum": 1267505682218,
+      "halfCount": 80743
+    },
+    {
+      "n": 2192764,
+      "phi": 925680,
+      "previousTotientSum": 1461521382302,
+      "halfCount": 203440
+    },
+    {
+      "n": 2303780,
+      "phi": 913248,
+      "previousTotientSum": 1613256687930,
+      "halfCount": 200570
+    },
+    {
+      "n": 2379492,
+      "phi": 786240,
+      "previousTotientSum": 1721035707170,
+      "halfCount": 172493
+    },
+    {
+      "n": 2767424,
+      "phi": 1257600,
+      "previousTotientSum": 2327946041796,
+      "halfCount": 276143
+    },
+    {
+      "n": 3104092,
+      "phi": 1501920,
+      "previousTotientSum": 2928805514084,
+      "halfCount": 330589
+    },
+    {
+      "n": 3311864,
+      "phi": 1587456,
+      "previousTotientSum": 3334006502448,
+      "halfCount": 348362
+    },
+    {
+      "n": 3313500,
+      "phi": 864800,
+      "previousTotientSum": 3337300969280,
+      "halfCount": 190637
+    },
+    {
+      "n": 3445570,
+      "phi": 1348720,
+      "previousTotientSum": 3608639880778,
+      "halfCount": 295822
+    },
+    {
+      "n": 3531046,
+      "phi": 1713600,
+      "previousTotientSum": 3789903140610,
+      "halfCount": 376694
+    },
+    {
+      "n": 3736224,
+      "phi": 1245312,
+      "previousTotientSum": 4243139223222,
+      "halfCount": 273666
+    },
+    {
+      "n": 3868678,
+      "phi": 1715200,
+      "previousTotientSum": 4549320651562,
+      "halfCount": 377193
+    },
+    {
+      "n": 3992720,
+      "phi": 1541120,
+      "previousTotientSum": 4845729889654,
+      "halfCount": 338892
+    },
+    {
+      "n": 3999998,
+      "phi": 1854720,
+      "previousTotientSum": 4863411331504,
+      "halfCount": 407447
+    },
+    {
+      "n": 4000000,
+      "phi": 1600000,
+      "previousTotientSum": 4863415647760,
+      "halfCount": 351695
+    },
+    {
+      "n": 4084080,
+      "phi": 737280,
+      "previousTotientSum": 5070023400680,
+      "halfCount": 161838
+    },
+    {
+      "n": 4153110,
+      "phi": 975744,
+      "previousTotientSum": 5242860918590,
+      "halfCount": 214568
+    },
+    {
+      "n": 4780464,
+      "phi": 1430784,
+      "previousTotientSum": 6946428588686,
+      "halfCount": 314485
+    },
+    {
+      "n": 5229098,
+      "phi": 2080512,
+      "previousTotientSum": 8311416443898,
+      "halfCount": 457310
+    },
+    {
+      "n": 5602386,
+      "phi": 1786224,
+      "previousTotientSum": 9540420639374,
+      "halfCount": 393079
+    },
+    {
+      "n": 5858946,
+      "phi": 1952964,
+      "previousTotientSum": 10434231054678,
+      "halfCount": 429632
+    },
+    {
+      "n": 6022116,
+      "phi": 2002464,
+      "previousTotientSum": 11023504146268,
+      "halfCount": 440025
+    },
+    {
+      "n": 6036744,
+      "phi": 1724736,
+      "previousTotientSum": 11077123990072,
+      "halfCount": 378855
+    },
+    {
+      "n": 6215356,
+      "phi": 2522016,
+      "previousTotientSum": 11742307477442,
+      "halfCount": 554156
+    },
+    {
+      "n": 6329436,
+      "phi": 2109808,
+      "previousTotientSum": 12177313040174,
+      "halfCount": 463546
+    },
+    {
+      "n": 6426666,
+      "phi": 2135040,
+      "previousTotientSum": 12554311743774,
+      "halfCount": 468643
+    },
+    {
+      "n": 6665260,
+      "phi": 2285184,
+      "previousTotientSum": 13503789097826,
+      "halfCount": 502047
+    },
+    {
+      "n": 7500738,
+      "phi": 2131920,
+      "previousTotientSum": 17101313686332,
+      "halfCount": 469108
+    },
+    {
+      "n": 7999998,
+      "phi": 2461536,
+      "previousTotientSum": 19453656956752,
+      "halfCount": 540622
+    },
+    {
+      "n": 8000010,
+      "phi": 2110176,
+      "previousTotientSum": 19453714858240,
+      "halfCount": 463240
+    },
+    {
+      "n": 8168160,
+      "phi": 1474560,
+      "previousTotientSum": 20280093917476,
+      "halfCount": 323939
+    },
+    {
+      "n": 8426256,
+      "phi": 2795136,
+      "previousTotientSum": 21581954508692,
+      "halfCount": 613781
+    },
+    {
+      "n": 8693394,
+      "phi": 2827040,
+      "previousTotientSum": 22972074796014,
+      "halfCount": 620618
+    },
+    {
+      "n": 9559356,
+      "phi": 3018672,
+      "previousTotientSum": 27776578219036,
+      "halfCount": 662886
+    },
+    {
+      "n": 9646962,
+      "phi": 2951424,
+      "previousTotientSum": 28288024942308,
+      "halfCount": 649079
+    },
+    {
+      "n": 10222470,
+      "phi": 2725920,
+      "previousTotientSum": 31763853878238,
+      "halfCount": 598612
+    },
+    {
+      "n": 11766006,
+      "phi": 3162240,
+      "previousTotientSum": 42080376444224,
+      "halfCount": 694110
+    },
+    {
+      "n": 12375732,
+      "phi": 4084000,
+      "previousTotientSum": 46554672520278,
+      "halfCount": 898416
+    },
+    {
+      "n": 13139214,
+      "phi": 3959520,
+      "previousTotientSum": 52475945934236,
+      "halfCount": 870745
+    },
+    {
+      "n": 13575520,
+      "phi": 4055040,
+      "previousTotientSum": 56018881253730,
+      "halfCount": 892575
+    },
+    {
+      "n": 14254830,
+      "phi": 3772224,
+      "previousTotientSum": 61765445195144,
+      "halfCount": 829226
+    },
+    {
+      "n": 15392772,
+      "phi": 5091840,
+      "previousTotientSum": 72020339923040,
+      "halfCount": 1118717
+    },
+    {
+      "n": 15818298,
+      "phi": 4875552,
+      "previousTotientSum": 76057317304026,
+      "halfCount": 1072216
+    },
+    {
+      "n": 15999996,
+      "phi": 4923072,
+      "previousTotientSum": 77814626455688,
+      "halfCount": 1082679
+    },
+    {
+      "n": 16000020,
+      "phi": 4220352,
+      "previousTotientSum": 77814860764252,
+      "halfCount": 929087
+    },
+    {
+      "n": 16546530,
+      "phi": 2903040,
+      "previousTotientSum": 83221465556334,
+      "halfCount": 638182
+    },
+    {
+      "n": 20601780,
+      "phi": 5440768,
+      "previousTotientSum": 129012260474358,
+      "halfCount": 1196094
+    },
+    {
+      "n": 21314640,
+      "phi": 5683840,
+      "previousTotientSum": 138094855968792,
+      "halfCount": 1250277
+    },
+    {
+      "n": 22626480,
+      "phi": 5769984,
+      "previousTotientSum": 155616446466404,
+      "halfCount": 1268182
+    },
+    {
+      "n": 23001630,
+      "phi": 6133760,
+      "previousTotientSum": 160819505336206,
+      "halfCount": 1348418
+    },
+    {
+      "n": 23152740,
+      "phi": 5698944,
+      "previousTotientSum": 162939466945380,
+      "halfCount": 1253074
+    },
+    {
+      "n": 24467130,
+      "phi": 6524496,
+      "previousTotientSum": 181964874765980,
+      "halfCount": 1433761
+    },
+    {
+      "n": 24538500,
+      "phi": 5184000,
+      "previousTotientSum": 183027997781864,
+      "halfCount": 1139866
+    },
+    {
+      "n": 27139170,
+      "phi": 7192448,
+      "previousTotientSum": 223879651999472,
+      "halfCount": 1581177
+    },
+    {
+      "n": 28114440,
+      "phi": 7497152,
+      "previousTotientSum": 240259392746458,
+      "halfCount": 1647846
+    },
+    {
+      "n": 28559190,
+      "phi": 6733440,
+      "previousTotientSum": 247920977470422,
+      "halfCount": 1479695
+    },
+    {
+      "n": 30739530,
+      "phi": 7698240,
+      "previousTotientSum": 287220839548438,
+      "halfCount": 1691435
+    },
+    {
+      "n": 31128720,
+      "phi": 7112448,
+      "previousTotientSum": 294539829975124,
+      "halfCount": 1565132
+    },
+    {
+      "n": 31999980,
+      "phi": 8494080,
+      "previousTotientSum": 311258283088284,
+      "halfCount": 1865788
+    },
+    {
+      "n": 32000430,
+      "phi": 6646080,
+      "previousTotientSum": 311267036235558,
+      "halfCount": 1459873
+    },
+    {
+      "n": 32031720,
+      "phi": 6905088,
+      "previousTotientSum": 311876049717896,
+      "halfCount": 1517729
+    },
+    {
+      "n": 32083590,
+      "phi": 5806080,
+      "previousTotientSum": 312886929801058,
+      "halfCount": 1275470
+    },
+    {
+      "n": 32312070,
+      "phi": 6935040,
+      "previousTotientSum": 317359181365762,
+      "halfCount": 1523485
+    },
+    {
+      "n": 38103870,
+      "phi": 8330784,
+      "previousTotientSum": 441326169686830,
+      "halfCount": 1830116
+    },
+    {
+      "n": 40352130,
+      "phi": 8491392,
+      "previousTotientSum": 494942143148262,
+      "halfCount": 1864703
+    },
+    {
+      "n": 43102290,
+      "phi": 8743680,
+      "previousTotientSum": 564705733445528,
+      "halfCount": 1920819
+    },
+    {
+      "n": 43841070,
+      "phi": 8985600,
+      "previousTotientSum": 584229922007878,
+      "halfCount": 1973914
+    },
+    {
+      "n": 47382060,
+      "phi": 10444800,
+      "previousTotientSum": 682416286549960,
+      "halfCount": 2295428
+    },
+    {
+      "n": 53251800,
+      "phi": 11750400,
+      "previousTotientSum": 861965914965938,
+      "halfCount": 2580544
+    },
+    {
+      "n": 53270070,
+      "phi": 11320320,
+      "previousTotientSum": 862557473467974,
+      "halfCount": 2485834
+    },
+    {
+      "n": 55587840,
+      "phi": 11304960,
+      "previousTotientSum": 939249786358876,
+      "halfCount": 2483225
+    },
+    {
+      "n": 59202990,
+      "phi": 12300480,
+      "previousTotientSum": 1065390426246788,
+      "halfCount": 2703041
+    },
+    {
+      "n": 60273570,
+      "phi": 13176768,
+      "previousTotientSum": 1104270160448672,
+      "halfCount": 2893680
+    },
+    {
+      "n": 63999810,
+      "phi": 13547520,
+      "previousTotientSum": 1245027304732106,
+      "halfCount": 2974254
+    },
+    {
+      "n": 64234170,
+      "phi": 11404800,
+      "previousTotientSum": 1254162300338836,
+      "halfCount": 2506114
+    },
+    {
+      "n": 64924860,
+      "phi": 11658240,
+      "previousTotientSum": 1281278535888680,
+      "halfCount": 2562373
+    },
+    {
+      "n": 69939870,
+      "phi": 12533760,
+      "previousTotientSum": 1486863671474762,
+      "halfCount": 2756020
+    },
+    {
+      "n": 79129050,
+      "phi": 13824000,
+      "previousTotientSum": 1903239366075506,
+      "halfCount": 3035677
+    },
+    {
+      "n": 81171090,
+      "phi": 14376960,
+      "previousTotientSum": 2002738579583032,
+      "halfCount": 3160178
+    },
+    {
+      "n": 84954870,
+      "phi": 15206400,
+      "previousTotientSum": 2193805229031874,
+      "halfCount": 3344308
+    },
+    {
+      "n": 85255170,
+      "phi": 15298560,
+      "previousTotientSum": 2209342042653366,
+      "halfCount": 3362853
+    },
+    {
+      "n": 88828740,
+      "phi": 15482880,
+      "previousTotientSum": 2398438085649976,
+      "halfCount": 3406648
+    },
+    {
+      "n": 91861770,
+      "phi": 15966720,
+      "previousTotientSum": 2565022190132180,
+      "halfCount": 3507749
+    },
+    {
+      "n": 98528430,
+      "phi": 17694720,
+      "previousTotientSum": 2950833012070998,
+      "halfCount": 3885124
+    },
+    {
+      "n": 108738630,
+      "phi": 19353600,
+      "previousTotientSum": 3594092274189750,
+      "halfCount": 4252691
+    },
+    {
+      "n": 109759650,
+      "phi": 19353600,
+      "previousTotientSum": 3661903836555876,
+      "halfCount": 4251717
+    },
+    {
+      "n": 127777650,
+      "phi": 22809600,
+      "previousTotientSum": 4962851740096318,
+      "halfCount": 5010338
+    }
+  ],
+  "finishedUTC": "2026-12-03T04:21:00+00:00"
+}

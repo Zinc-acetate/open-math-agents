@@ -1,0 +1,9 @@
+{
+  "limit": 2000000,
+  "aAtLimit": 403512460390,
+  "negativeIncrements": 0,
+  "equalTransitionsFrom": [0, 1, 3, 4, 8, 12, 17, 23, 41, 59],
+  "minRatioFrom100": {"q":182,"delta":10,"phi":72},
+  "verifiedOEISRows": 5001,
+  "deltaInt32LE_SHA256": "c3609d41a4a69a63d45bf819113952cfbf9bc40910ebe7cc1c0a70fb0fb4814f"
+}

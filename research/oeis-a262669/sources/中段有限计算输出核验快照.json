@@ -1,0 +1,291 @@
+{
+  "startedUTC": "2026-12-03T02:33:26+00:00",
+  "verifierSHA256": "47c64a821e9be965c9e01828bdebb71e9cad911127e364665915fd6978c2d4b2",
+  "selectorSHA256": "3ba37a22ab162804d989cbd70c530fa4aeae6ba1d84070fdcaaf64b17268ff69",
+  "runnerSHA256": "da9c707c124d21fd1e0ef48e06598ff9a4abe1e9c90302e21841759bffce8a87",
+  "integerShortcuts": {
+    "quotientCases": 6600,
+    "correctedHighEstimates": 1494,
+    "divisibilityCases": 2871
+  },
+  "listingCompletedUTC": "2026-12-03T02:33:26+00:00",
+  "bands": [
+    {
+      "band": 0,
+      "inputSHA256": "7948003bcf812bdc7cb9adceea04a77812fc08864c83a3d592268409039df8b1",
+      "inputOrders": 775937,
+      "verifiedParts": 95,
+      "expectedParts": 95,
+      "checkedOrders": 775937,
+      "missingParts": 0,
+      "firstMissingIndex": null,
+      "minSurplusThousandths": 16098480,
+      "argMin": 2042040,
+      "failures": [],
+      "checkedInputStreamSHA256": "7948003bcf812bdc7cb9adceea04a77812fc08864c83a3d592268409039df8b1",
+      "checkedHalfCountsStreamSHA256": "d5906adabb341479f471667219db9042c2ea8a1840b47e3a43fde5b21787db90"
+    },
+    {
+      "band": 1,
+      "inputSHA256": "a2c1cf1a34304ad271424c47767645a454bd9558d193d2ff9a37b79b25392087",
+      "inputOrders": 977206,
+      "verifiedParts": 50,
+      "expectedParts": 120,
+      "checkedOrders": 409600,
+      "missingParts": 70,
+      "firstMissingIndex": 409600,
+      "minSurplusThousandths": 33412960,
+      "argMin": 4084080,
+      "failures": [],
+      "checkedInputStreamSHA256": "c2e320481a2ead28306587d8d003c5acc60cdb2ac6fa34dadc33376772353fef",
+      "checkedHalfCountsStreamSHA256": "eca8a3d8376b561a805ec60160e80e26210bb6db2fcd355891f005a99d65357e"
+    },
+    {
+      "band": 2,
+      "inputSHA256": "180eb31476244bdc828c2e25f99a8ccd2527891c422d5754abee7704c46b3bd6",
+      "inputOrders": 1057787,
+      "verifiedParts": 0,
+      "expectedParts": 130,
+      "checkedOrders": 0,
+      "missingParts": 130,
+      "firstMissingIndex": 0,
+      "minSurplusThousandths": null,
+      "argMin": null,
+      "failures": [],
+      "checkedInputStreamSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "checkedHalfCountsStreamSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "band": 3,
+      "inputSHA256": "9307a5bad98482bc1badc87ebe21c48b6b773f95783f50e43d2be1b675e6e2e5",
+      "inputOrders": 641713,
+      "verifiedParts": 0,
+      "expectedParts": 157,
+      "checkedOrders": 0,
+      "missingParts": 157,
+      "firstMissingIndex": 0,
+      "minSurplusThousandths": null,
+      "argMin": null,
+      "failures": [],
+      "checkedInputStreamSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "checkedHalfCountsStreamSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "band": 4,
+      "inputSHA256": "8c122a86ccd3518b99f6a231f3012f8b27ab005b3b35644f66c538c5c0d527f4",
+      "inputOrders": 72272,
+      "verifiedParts": 0,
+      "expectedParts": 36,
+      "checkedOrders": 0,
+      "missingParts": 36,
+      "firstMissingIndex": 0,
+      "minSurplusThousandths": null,
+      "argMin": null,
+      "failures": [],
+      "checkedInputStreamSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "checkedHalfCountsStreamSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "band": 5,
+      "inputSHA256": "719ee5f38482641f796ac3d1046305e0374cf11852b1dac17a6f34edd78ab99b",
+      "inputOrders": 150,
+      "verifiedParts": 0,
+      "expectedParts": 1,
+      "checkedOrders": 0,
+      "missingParts": 1,
+      "firstMissingIndex": 0,
+      "minSurplusThousandths": null,
+      "argMin": null,
+      "failures": [],
+      "checkedInputStreamSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "checkedHalfCountsStreamSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "checkedOrders": 1185537,
+  "expectedOrders": 3525065,
+  "complete": false,
+  "failures": [],
+  "euclidChecks": [
+    {
+      "n": 2000004,
+      "phi": 666664,
+      "previousTotientSum": 1215859022612,
+      "halfCount": 146383
+    },
+    {
+      "n": 2042040,
+      "phi": 368640,
+      "previousTotientSum": 1267505682218,
+      "halfCount": 80743
+    },
+    {
+      "n": 2192764,
+      "phi": 925680,
+      "previousTotientSum": 1461521382302,
+      "halfCount": 203440
+    },
+    {
+      "n": 2303780,
+      "phi": 913248,
+      "previousTotientSum": 1613256687930,
+      "halfCount": 200570
+    },
+    {
+      "n": 2379492,
+      "phi": 786240,
+      "previousTotientSum": 1721035707170,
+      "halfCount": 172493
+    },
+    {
+      "n": 2767424,
+      "phi": 1257600,
+      "previousTotientSum": 2327946041796,
+      "halfCount": 276143
+    },
+    {
+      "n": 3104092,
+      "phi": 1501920,
+      "previousTotientSum": 2928805514084,
+      "halfCount": 330589
+    },
+    {
+      "n": 3311864,
+      "phi": 1587456,
+      "previousTotientSum": 3334006502448,
+      "halfCount": 348362
+    },
+    {
+      "n": 3313500,
+      "phi": 864800,
+      "previousTotientSum": 3337300969280,
+      "halfCount": 190637
+    },
+    {
+      "n": 3445570,
+      "phi": 1348720,
+      "previousTotientSum": 3608639880778,
+      "halfCount": 295822
+    },
+    {
+      "n": 3531046,
+      "phi": 1713600,
+      "previousTotientSum": 3789903140610,
+      "halfCount": 376694
+    },
+    {
+      "n": 3736224,
+      "phi": 1245312,
+      "previousTotientSum": 4243139223222,
+      "halfCount": 273666
+    },
+    {
+      "n": 3868678,
+      "phi": 1715200,
+      "previousTotientSum": 4549320651562,
+      "halfCount": 377193
+    },
+    {
+      "n": 3992720,
+      "phi": 1541120,
+      "previousTotientSum": 4845729889654,
+      "halfCount": 338892
+    },
+    {
+      "n": 3999998,
+      "phi": 1854720,
+      "previousTotientSum": 4863411331504,
+      "halfCount": 407447
+    },
+    {
+      "n": 4000000,
+      "phi": 1600000,
+      "previousTotientSum": 4863415647760,
+      "halfCount": 351695
+    },
+    {
+      "n": 4076550,
+      "phi": 1086960,
+      "previousTotientSum": 5051344368654,
+      "halfCount": 238986
+    },
+    {
+      "n": 4084080,
+      "phi": 737280,
+      "previousTotientSum": 5070023400680,
+      "halfCount": 161838
+    },
+    {
+      "n": 4390212,
+      "phi": 1463400,
+      "previousTotientSum": 5858580778552,
+      "halfCount": 321560
+    },
+    {
+      "n": 4614504,
+      "phi": 1538160,
+      "previousTotientSum": 6472492553572,
+      "halfCount": 337984
+    },
+    {
+      "n": 4801174,
+      "phi": 1936512,
+      "previousTotientSum": 7006745355772,
+      "halfCount": 425471
+    },
+    {
+      "n": 4858750,
+      "phi": 1716000,
+      "previousTotientSum": 7175803192786,
+      "halfCount": 377302
+    },
+    {
+      "n": 4929468,
+      "phi": 1643152,
+      "previousTotientSum": 7386208622612,
+      "halfCount": 361249
+    },
+    {
+      "n": 5011038,
+      "phi": 1645560,
+      "previousTotientSum": 7632677082202,
+      "halfCount": 361410
+    },
+    {
+      "n": 5018350,
+      "phi": 1992000,
+      "previousTotientSum": 7654966906658,
+      "halfCount": 437751
+    },
+    {
+      "n": 5107632,
+      "phi": 1683456,
+      "previousTotientSum": 7929771193762,
+      "halfCount": 370904
+    },
+    {
+      "n": 5164686,
+      "phi": 1721556,
+      "previousTotientSum": 8107917049780,
+      "halfCount": 378308
+    },
+    {
+      "n": 5213290,
+      "phi": 2085312,
+      "previousTotientSum": 8261239137688,
+      "halfCount": 458634
+    },
+    {
+      "n": 5332540,
+      "phi": 2020608,
+      "previousTotientSum": 8643501001404,
+      "halfCount": 444425
+    },
+    {
+      "n": 5676062,
+      "phi": 2288832,
+      "previousTotientSum": 9792999777028,
+      "halfCount": 502839
+    }
+  ],
+  "finishedUTC": "2026-12-03T02:33:29+00:00"
+}

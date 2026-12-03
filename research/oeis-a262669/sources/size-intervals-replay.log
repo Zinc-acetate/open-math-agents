@@ -1,0 +1,7 @@
+checked 2000, through 3288
+checked 4000, through 12114
+checked 6000, through 38594
+checked 8000, through 117665
+checked 10000, through 353736
+verified 10631 complete intervals [246,500000]; minimum strong-size slack 2, minimum strict-diagonal slack 13176
+Independent generation reproduced 434792 bytes; SHA-256 cb21a3ad5bb0516ee98442302e77adf4b8a4665037d695ef0302e4849d859a9e
