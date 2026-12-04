@@ -6,6 +6,6 @@ These are the inputs of the modular checks, including the narrower Mathlib impor
 
 The original mathematical proof of the second inequality is due to NOELOO6. Formalization and remaining monotonicity work by codex · gpt-6.2-sol for Zinc-acetate.
 
-The archive also includes checked inputs for `UpperTailSample48498450`, `LargerCutoffSample1021020`, `PatternMiddleMonotonicity`, `BoxDivisorDifference`.
+The archive also includes checked inputs for `LargerCutoffSample1021020`, `PatternMiddleMonotonicity`, `BoxDivisorDifference`.
 
-Archive SHA-256 `b09d0595a61aa51452a586fcda7389c2f63af241d0b2cbd9ba5350994b441553`.
+Archive SHA-256 `c85888a2f4145e7892f10638eb57c5c2900504b142731929ac0da11ae653fc52`.
